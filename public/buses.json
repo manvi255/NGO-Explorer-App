@@ -1,0 +1,773 @@
+{
+    "routes": [
+        {
+            "id": "route-1",
+            "name": "Downtown Express"
+        },
+        {
+            "id": "route-2",
+            "name": "Suburban Route"
+        },
+        {
+            "id": "route-3",
+            "name": "Night Service"
+        }
+    ],
+    "buses": {
+        "bus-1": {
+            "id": "bus-1",
+            "number": "Bus 101",
+            "route": "Downtown Express",
+            "routeId": "route-1",
+            "currentLocation": "Central Station",
+            "stops": [
+                {
+                    "name": "Central Station",
+                    "time": "06:00"
+                },
+                {
+                    "name": "City Center",
+                    "time": "06:15"
+                },
+                {
+                    "name": "Market Square",
+                    "time": "06:30"
+                },
+                {
+                    "name": "Park Avenue",
+                    "time": "06:45"
+                },
+                {
+                    "name": "University",
+                    "time": "07:00"
+                },
+                {
+                    "name": "Hospital",
+                    "time": "07:15"
+                },
+                {
+                    "name": "Airport Terminal",
+                    "time": "07:30"
+                }
+            ]
+        },
+        "bus-2": {
+            "id": "bus-2",
+            "number": "Bus 102",
+            "route": "Downtown Express",
+            "routeId": "route-1",
+            "currentLocation": "Central Station",
+            "stops": [
+                {
+                    "name": "Central Station",
+                    "time": "06:30"
+                },
+                {
+                    "name": "City Center",
+                    "time": "06:45"
+                },
+                {
+                    "name": "Market Square",
+                    "time": "07:00"
+                },
+                {
+                    "name": "Park Avenue",
+                    "time": "07:15"
+                },
+                {
+                    "name": "University",
+                    "time": "07:30"
+                },
+                {
+                    "name": "Hospital",
+                    "time": "07:45"
+                },
+                {
+                    "name": "Airport Terminal",
+                    "time": "08:00"
+                }
+            ]
+        },
+        "bus-3": {
+            "id": "bus-3",
+            "number": "Bus 103",
+            "route": "Downtown Express",
+            "routeId": "route-1",
+            "currentLocation": "Central Station",
+            "stops": [
+                {
+                    "name": "Central Station",
+                    "time": "07:00"
+                },
+                {
+                    "name": "City Center",
+                    "time": "07:15"
+                },
+                {
+                    "name": "Market Square",
+                    "time": "07:30"
+                },
+                {
+                    "name": "Park Avenue",
+                    "time": "07:45"
+                },
+                {
+                    "name": "University",
+                    "time": "08:00"
+                },
+                {
+                    "name": "Hospital",
+                    "time": "08:15"
+                },
+                {
+                    "name": "Airport Terminal",
+                    "time": "08:30"
+                }
+            ]
+        },
+        "bus-4": {
+            "id": "bus-4",
+            "number": "Bus 104",
+            "route": "Downtown Express",
+            "routeId": "route-1",
+            "currentLocation": "Central Station",
+            "stops": [
+                {
+                    "name": "Central Station",
+                    "time": "07:30"
+                },
+                {
+                    "name": "City Center",
+                    "time": "07:45"
+                },
+                {
+                    "name": "Market Square",
+                    "time": "08:00"
+                },
+                {
+                    "name": "Park Avenue",
+                    "time": "08:15"
+                },
+                {
+                    "name": "University",
+                    "time": "08:30"
+                },
+                {
+                    "name": "Hospital",
+                    "time": "08:45"
+                },
+                {
+                    "name": "Airport Terminal",
+                    "time": "09:00"
+                }
+            ]
+        },
+        "bus-5": {
+            "id": "bus-5",
+            "number": "Bus 105",
+            "route": "Downtown Express",
+            "routeId": "route-1",
+            "currentLocation": "Central Station",
+            "stops": [
+                {
+                    "name": "Central Station",
+                    "time": "08:00"
+                },
+                {
+                    "name": "City Center",
+                    "time": "08:15"
+                },
+                {
+                    "name": "Market Square",
+                    "time": "08:30"
+                },
+                {
+                    "name": "Park Avenue",
+                    "time": "08:45"
+                },
+                {
+                    "name": "University",
+                    "time": "09:00"
+                },
+                {
+                    "name": "Hospital",
+                    "time": "09:15"
+                },
+                {
+                    "name": "Airport Terminal",
+                    "time": "09:30"
+                }
+            ]
+        },
+        "bus-6": {
+            "id": "bus-6",
+            "number": "Bus 106",
+            "route": "Downtown Express",
+            "routeId": "route-1",
+            "currentLocation": "Central Station",
+            "stops": [
+                {
+                    "name": "Central Station",
+                    "time": "08:30"
+                },
+                {
+                    "name": "City Center",
+                    "time": "08:45"
+                },
+                {
+                    "name": "Market Square",
+                    "time": "09:00"
+                },
+                {
+                    "name": "Park Avenue",
+                    "time": "09:15"
+                },
+                {
+                    "name": "University",
+                    "time": "09:30"
+                },
+                {
+                    "name": "Hospital",
+                    "time": "09:45"
+                },
+                {
+                    "name": "Airport Terminal",
+                    "time": "10:00"
+                }
+            ]
+        },
+        "bus-7": {
+            "id": "bus-7",
+            "number": "Bus 107",
+            "route": "Downtown Express",
+            "routeId": "route-1",
+            "currentLocation": "Central Station",
+            "stops": [
+                {
+                    "name": "Central Station",
+                    "time": "09:00"
+                },
+                {
+                    "name": "City Center",
+                    "time": "09:15"
+                },
+                {
+                    "name": "Market Square",
+                    "time": "09:30"
+                },
+                {
+                    "name": "Park Avenue",
+                    "time": "09:45"
+                },
+                {
+                    "name": "University",
+                    "time": "10:00"
+                },
+                {
+                    "name": "Hospital",
+                    "time": "10:15"
+                },
+                {
+                    "name": "Airport Terminal",
+                    "time": "10:30"
+                }
+            ]
+        },
+        "bus-8": {
+            "id": "bus-8",
+            "number": "Bus 108",
+            "route": "Downtown Express",
+            "routeId": "route-1",
+            "currentLocation": "Central Station",
+            "stops": [
+                {
+                    "name": "Central Station",
+                    "time": "09:30"
+                },
+                {
+                    "name": "City Center",
+                    "time": "09:45"
+                },
+                {
+                    "name": "Market Square",
+                    "time": "10:00"
+                },
+                {
+                    "name": "Park Avenue",
+                    "time": "10:15"
+                },
+                {
+                    "name": "University",
+                    "time": "10:30"
+                },
+                {
+                    "name": "Hospital",
+                    "time": "10:45"
+                },
+                {
+                    "name": "Airport Terminal",
+                    "time": "11:00"
+                }
+            ]
+        },
+        "bus-9": {
+            "id": "bus-9",
+            "number": "Bus 109",
+            "route": "Downtown Express",
+            "routeId": "route-1",
+            "currentLocation": "Central Station",
+            "stops": [
+                {
+                    "name": "Central Station",
+                    "time": "10:00"
+                },
+                {
+                    "name": "City Center",
+                    "time": "10:15"
+                },
+                {
+                    "name": "Market Square",
+                    "time": "10:30"
+                },
+                {
+                    "name": "Park Avenue",
+                    "time": "10:45"
+                },
+                {
+                    "name": "University",
+                    "time": "11:00"
+                },
+                {
+                    "name": "Hospital",
+                    "time": "11:15"
+                },
+                {
+                    "name": "Airport Terminal",
+                    "time": "11:30"
+                }
+            ]
+        },
+        "bus-10": {
+            "id": "bus-10",
+            "number": "Bus 110",
+            "route": "Downtown Express",
+            "routeId": "route-1",
+            "currentLocation": "Central Station",
+            "stops": [
+                {
+                    "name": "Central Station",
+                    "time": "12:00"
+                },
+                {
+                    "name": "City Center",
+                    "time": "12:15"
+                },
+                {
+                    "name": "Market Square",
+                    "time": "12:30"
+                },
+                {
+                    "name": "Park Avenue",
+                    "time": "12:45"
+                },
+                {
+                    "name": "University",
+                    "time": "13:00"
+                },
+                {
+                    "name": "Hospital",
+                    "time": "13:15"
+                },
+                {
+                    "name": "Airport Terminal",
+                    "time": "13:30"
+                }
+            ]
+        },
+        "bus-11": {
+            "id": "bus-11",
+            "number": "Bus 111",
+            "route": "Downtown Express",
+            "routeId": "route-1",
+            "currentLocation": "Central Station",
+            "stops": [
+                {
+                    "name": "Central Station",
+                    "time": "14:00"
+                },
+                {
+                    "name": "City Center",
+                    "time": "14:15"
+                },
+                {
+                    "name": "Market Square",
+                    "time": "14:30"
+                },
+                {
+                    "name": "Park Avenue",
+                    "time": "14:45"
+                },
+                {
+                    "name": "University",
+                    "time": "15:00"
+                },
+                {
+                    "name": "Hospital",
+                    "time": "15:15"
+                },
+                {
+                    "name": "Airport Terminal",
+                    "time": "15:30"
+                }
+            ]
+        },
+        "bus-12": {
+            "id": "bus-12",
+            "number": "Bus 201",
+            "route": "Suburban Route",
+            "routeId": "route-2",
+            "currentLocation": "Downtown",
+            "stops": [
+                {
+                    "name": "Downtown",
+                    "time": "06:30"
+                },
+                {
+                    "name": "Business District",
+                    "time": "06:50"
+                },
+                {
+                    "name": "Shopping Mall",
+                    "time": "07:10"
+                },
+                {
+                    "name": "Residential Area",
+                    "time": "07:30"
+                },
+                {
+                    "name": "Sports Complex",
+                    "time": "07:50"
+                }
+            ]
+        },
+        "bus-13": {
+            "id": "bus-13",
+            "number": "Bus 202",
+            "route": "Suburban Route",
+            "routeId": "route-2",
+            "currentLocation": "Downtown",
+            "stops": [
+                {
+                    "name": "Downtown",
+                    "time": "07:15"
+                },
+                {
+                    "name": "Business District",
+                    "time": "07:35"
+                },
+                {
+                    "name": "Shopping Mall",
+                    "time": "07:55"
+                },
+                {
+                    "name": "Residential Area",
+                    "time": "08:15"
+                },
+                {
+                    "name": "Sports Complex",
+                    "time": "08:35"
+                }
+            ]
+        },
+        "bus-14": {
+            "id": "bus-14",
+            "number": "Bus 203",
+            "route": "Suburban Route",
+            "routeId": "route-2",
+            "currentLocation": "Downtown",
+            "stops": [
+                {
+                    "name": "Downtown",
+                    "time": "08:00"
+                },
+                {
+                    "name": "Business District",
+                    "time": "08:20"
+                },
+                {
+                    "name": "Shopping Mall",
+                    "time": "08:40"
+                },
+                {
+                    "name": "Residential Area",
+                    "time": "09:00"
+                },
+                {
+                    "name": "Sports Complex",
+                    "time": "09:20"
+                }
+            ]
+        },
+        "bus-15": {
+            "id": "bus-15",
+            "number": "Bus 204",
+            "route": "Suburban Route",
+            "routeId": "route-2",
+            "currentLocation": "Downtown",
+            "stops": [
+                {
+                    "name": "Downtown",
+                    "time": "09:00"
+                },
+                {
+                    "name": "Business District",
+                    "time": "09:20"
+                },
+                {
+                    "name": "Shopping Mall",
+                    "time": "09:40"
+                },
+                {
+                    "name": "Residential Area",
+                    "time": "10:00"
+                },
+                {
+                    "name": "Sports Complex",
+                    "time": "10:20"
+                }
+            ]
+        },
+        "bus-16": {
+            "id": "bus-16",
+            "number": "Bus 205",
+            "route": "Suburban Route",
+            "routeId": "route-2",
+            "currentLocation": "Downtown",
+            "stops": [
+                {
+                    "name": "Downtown",
+                    "time": "10:00"
+                },
+                {
+                    "name": "Business District",
+                    "time": "10:20"
+                },
+                {
+                    "name": "Shopping Mall",
+                    "time": "10:40"
+                },
+                {
+                    "name": "Residential Area",
+                    "time": "11:00"
+                },
+                {
+                    "name": "Sports Complex",
+                    "time": "11:20"
+                }
+            ]
+        },
+        "bus-17": {
+            "id": "bus-17",
+            "number": "Bus 206",
+            "route": "Suburban Route",
+            "routeId": "route-2",
+            "currentLocation": "Downtown",
+            "stops": [
+                {
+                    "name": "Downtown",
+                    "time": "12:00"
+                },
+                {
+                    "name": "Business District",
+                    "time": "12:20"
+                },
+                {
+                    "name": "Shopping Mall",
+                    "time": "12:40"
+                },
+                {
+                    "name": "Residential Area",
+                    "time": "13:00"
+                },
+                {
+                    "name": "Sports Complex",
+                    "time": "13:20"
+                }
+            ]
+        },
+        "bus-18": {
+            "id": "bus-18",
+            "number": "Bus 207",
+            "route": "Suburban Route",
+            "routeId": "route-2",
+            "currentLocation": "Downtown",
+            "stops": [
+                {
+                    "name": "Downtown",
+                    "time": "14:00"
+                },
+                {
+                    "name": "Business District",
+                    "time": "14:20"
+                },
+                {
+                    "name": "Shopping Mall",
+                    "time": "14:40"
+                },
+                {
+                    "name": "Residential Area",
+                    "time": "15:00"
+                },
+                {
+                    "name": "Sports Complex",
+                    "time": "15:20"
+                }
+            ]
+        },
+        "bus-19": {
+            "id": "bus-19",
+            "number": "Bus 301",
+            "route": "Night Service",
+            "routeId": "route-3",
+            "currentLocation": "Station Platform",
+            "stops": [
+                {
+                    "name": "Station Platform",
+                    "time": "19:00"
+                },
+                {
+                    "name": "Tech Park",
+                    "time": "19:20"
+                },
+                {
+                    "name": "Industrial Zone",
+                    "time": "19:40"
+                },
+                {
+                    "name": "Warehouse District",
+                    "time": "20:00"
+                },
+                {
+                    "name": "Border Checkpoint",
+                    "time": "20:20"
+                }
+            ]
+        },
+        "bus-20": {
+            "id": "bus-20",
+            "number": "Bus 302",
+            "route": "Night Service",
+            "routeId": "route-3",
+            "currentLocation": "Station Platform",
+            "stops": [
+                {
+                    "name": "Station Platform",
+                    "time": "19:30"
+                },
+                {
+                    "name": "Tech Park",
+                    "time": "19:50"
+                },
+                {
+                    "name": "Industrial Zone",
+                    "time": "20:10"
+                },
+                {
+                    "name": "Warehouse District",
+                    "time": "20:30"
+                },
+                {
+                    "name": "Border Checkpoint",
+                    "time": "20:50"
+                }
+            ]
+        },
+        "bus-21": {
+            "id": "bus-21",
+            "number": "Bus 303",
+            "route": "Night Service",
+            "routeId": "route-3",
+            "currentLocation": "Station Platform",
+            "stops": [
+                {
+                    "name": "Station Platform",
+                    "time": "20:00"
+                },
+                {
+                    "name": "Tech Park",
+                    "time": "20:20"
+                },
+                {
+                    "name": "Industrial Zone",
+                    "time": "20:40"
+                },
+                {
+                    "name": "Warehouse District",
+                    "time": "21:00"
+                },
+                {
+                    "name": "Border Checkpoint",
+                    "time": "21:20"
+                }
+            ]
+        },
+        "bus-22": {
+            "id": "bus-22",
+            "number": "Bus 304",
+            "route": "Night Service",
+            "routeId": "route-3",
+            "currentLocation": "Station Platform",
+            "stops": [
+                {
+                    "name": "Station Platform",
+                    "time": "20:30"
+                },
+                {
+                    "name": "Tech Park",
+                    "time": "20:50"
+                },
+                {
+                    "name": "Industrial Zone",
+                    "time": "21:10"
+                },
+                {
+                    "name": "Warehouse District",
+                    "time": "21:30"
+                },
+                {
+                    "name": "Border Checkpoint",
+                    "time": "21:50"
+                }
+            ]
+        },
+        "bus-23": {
+            "id": "bus-23",
+            "number": "Bus 305",
+            "route": "Night Service",
+            "routeId": "route-3",
+            "currentLocation": "Station Platform",
+            "stops": [
+                {
+                    "name": "Station Platform",
+                    "time": "21:00"
+                },
+                {
+                    "name": "Tech Park",
+                    "time": "21:20"
+                },
+                {
+                    "name": "Industrial Zone",
+                    "time": "21:40"
+                },
+                {
+                    "name": "Warehouse District",
+                    "time": "22:00"
+                },
+                {
+                    "name": "Border Checkpoint",
+                    "time": "22:20"
+                }
+            ]
+        }
+    }
+}
